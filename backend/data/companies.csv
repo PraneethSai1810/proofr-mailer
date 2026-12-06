@@ -1,0 +1,42 @@
+company,website,sector,hq_city,one_line_description,company_source_url,company_id
+Neuron7 AI,https://neuron7.ai/,AI/ML,Bengaluru,AI platform for service resolution and customer support.,https://inc42.com/startups/indian-ai-startup-tracker/,neuron7-ai
+Enterpret,https://www.enterpret.com/,AI/ML,Bengaluru,AI platform that analyses customer feedback.,https://inc42.com/startups/indian-ai-startup-tracker/,enterpret
+TrueFoundry,https://truefoundry.com/,AI/ML,Bengaluru,Platform for deploying and managing machine-learning models.,https://inc42.com/startups/indian-ai-startup-tracker/,truefoundry
+LimeChat,https://www.limechat.ai/,AI/ML,Bengaluru,AI-powered conversational commerce and customer support platform.,https://inc42.com/startups/indian-ai-startup-tracker/,limechat
+RagaAI,https://raga.ai/,AI/ML,Bengaluru,AI testing and evaluation platform.,https://inc42.com/startups/indian-ai-startup-tracker/,ragaai
+Kombai,https://kombai.com/,AI/ML,Pune,AI tool that converts designs into frontend code.,https://inc42.com/startups/indian-ai-startup-tracker/,kombai
+Portkey,https://portkey.ai/,AI/ML,Bengaluru,Infrastructure and observability platform for applications built with LLMs.,https://inc42.com/startups/indian-ai-startup-tracker/,portkey
+Upliance,https://upliance.ai/,AI/ML,Bengaluru,AI-enabled smart kitchen appliance and cooking platform.,https://inc42.com/startups/indian-ai-startup-tracker/,upliance
+Clueso,https://www.clueso.io/,AI/ML,Bengaluru,AI tool for creating product walkthrough and documentation videos.,https://inc42.com/startups/indian-ai-startup-tracker/,clueso
+Sarvam AI,https://www.sarvam.ai/,AI/ML,Bengaluru,Builds generative AI models and applications for Indian languages.,https://inc42.com/startups/indian-ai-startup-tracker/,sarvam-ai
+Akudo,https://akudo.in/,FinTech,Sonipat,App-based neobank and financial-services platform for teenagers.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,akudo
+Jupiter,https://jupiter.money/,FinTech,Mumbai,Digital banking and personal-finance platform.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,jupiter
+Fi,https://fi.money/,FinTech,Bengaluru,Digital banking and personal-finance platform.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,fi
+Fam (FamPay),https://famapp.in/,FinTech,Bengaluru,Payments and money-management app designed for teenagers and young users.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,fam-fampay
+OneScore,https://onescore.app/,FinTech,Pune,Credit-score and credit-management platform.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,onescore
+Jai Kisan,https://www.jai-kisan.com/,FinTech,Mumbai,Digital financial-services platform focused on rural and agricultural customers.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,jai-kisan
+KreditBee,https://www.kreditbee.in/,FinTech,Bengaluru,Digital lending platform.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,kreditbee
+INDmoney,https://www.indmoney.com/,FinTech,Gurugram,Personal-finance platform for tracking and investing across assets.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,indmoney
+Khatabook,https://khatabook.com/,FinTech,Bengaluru,Digital ledger and business-management app for merchants.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,khatabook
+Niyo,https://goniyo.com/,FinTech,Bengaluru,Digital banking and travel-finance services.,https://www.dnb.co.in/file/publications/india%E2%80%99s-leading-bfsi-and-fintech-companies-2022/238/,niyo
+Whatfix,https://whatfix.com/,SaaS,Bengaluru,Digital adoption platform that helps users navigate enterprise software.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,whatfix
+BrowserStack,https://www.browserstack.com/,SaaS,Mumbai,Cloud platform for testing websites and mobile applications across browsers and devices.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,browserstack
+Jiffy.ai,https://www.jiffy.ai/,SaaS,Bengaluru,Enterprise automation platform.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,jiffy-ai
+Leena AI,https://leena.ai/,SaaS,Delhi NCR,AI-powered employee experience and HR automation platform.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,leena-ai
+Spyne,https://www.spyne.ai/,SaaS,Delhi NCR,AI-powered visual content and imaging software for businesses.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,spyne
+Locale.ai,https://locale.ai/,SaaS,Bengaluru,Data analytics and operations intelligence platform.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,locale-ai
+UnifyApps,https://www.unifyapps.com/,SaaS,Delhi NCR,Enterprise application integration and automation platform.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,unifyapps
+Contlo,https://contlo.com/,SaaS,Bengaluru,AI-powered marketing platform for commerce brands.,https://www.foundersday.co/india-startup-funding-for-series-a-deals/india-saas-startups-series-a,contlo
+Codeyoung,https://www.codeyoung.com/,EdTech,unknown,Live online learning platform for children.,https://fundingwatcher.onrender.com/startups/education/india/,codeyoung
+Newron,unknown,EdTech,Bhubaneswar,Technology-led K–12 school management and operations platform.,https://fundingwatcher.onrender.com/startups/education/india/,newron
+Gradehunt,unknown,EdTech,unknown,"Online test-series platform for CA, CS, CMA and school examinations.",https://fundingwatcher.onrender.com/startups/education/india/,gradehunt
+60Plus India,unknown,HealthTech,Chennai,Senior-care and health-support services.,https://www.womencanstartup.com/startup-directory/industry/healthtech,60plus-india
+Aara Health,unknown,HealthTech,Mumbai,Women's health and wellness platform.,https://www.womencanstartup.com/startup-directory/industry/healthtech,aara-health
+Arva Health,unknown,HealthTech,Bengaluru,Women's reproductive and fertility health platform.,https://www.womencanstartup.com/startup-directory/industry/healthtech,arva-health
+Aurelle Health,unknown,HealthTech,Hyderabad,Women's health and wellness company.,https://www.womencanstartup.com/startup-directory/industry/healthtech,aurelle-health
+Avni,unknown,HealthTech,Thane,Health and wellness products/services.,https://www.womencanstartup.com/startup-directory/industry/healthtech,avni
+Humm Care,unknown,HealthTech,Mumbai,Women's health and wellness platform.,https://www.womencanstartup.com/startup-directory/industry/healthtech,humm-care
+MindPeers,unknown,HealthTech,New Delhi,Mental-health and emotional-wellness platform.,https://www.womencanstartup.com/startup-directory/industry/healthtech,mindpeers
+Newmi Care,unknown,HealthTech,Gurugram,Women's healthcare services platform.,https://www.womencanstartup.com/startup-directory/industry/healthtech,newmi-care
+The Woman's Company,unknown,HealthTech,New Delhi,Women's personal-care and wellness brand.,https://www.womencanstartup.com/startup-directory/industry/healthtech,the-woman-s-company
+Veera Health,unknown,HealthTech,Mumbai,Digital healthcare platform focused on women's health.,https://www.womencanstartup.com/startup-directory/industry/healthtech,veera-health

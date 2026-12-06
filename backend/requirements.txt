@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+python-dotenv
+pandas
+bcrypt
+PyJWT
+email-validator
+python-multipart
+pdfplumber
+groq
+fastembed
