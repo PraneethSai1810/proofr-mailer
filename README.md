@@ -117,6 +117,21 @@ frontend/
   src/components/  shared UI
 ```
 
+
+## Screenshots
+
+| Landing | Matches |
+|---|---|
+| ![Landing](docs/screenshots/landing.png) | ![Matches](docs/screenshots/matches.png) |
+
+| Founder profile | Email review |
+|---|---|
+| ![Founder](docs/screenshots/founder.png) | ![Email](docs/screenshots/email.png) |
+
+| Outreach tracker | Real test email (local run) |
+|---|---|
+| ![Outreach](docs/screenshots/outreach.png) | ![Test email](docs/screenshots/test-email.png) |
+
 ## Known limitations
 
 - The database is small (41 startups, 75 founders) by design. Quality and sources mattered more than size.
