@@ -13,7 +13,7 @@ from pydantic import BaseModel, EmailStr, Field
 from .auth import current_user
 from .db import db
 from .extract import MODEL
-from .match import find_match, get_profile
+from .match import get_profile, rank_cached
 from .models import Profile
 
 router = APIRouter(tags=["outreach"])
@@ -168,8 +168,7 @@ def draft(req: DraftRequest, user: dict = Depends(current_user)):
     if not person:
         raise HTTPException(404, "Person not found")
     company = db.companies.find_one({"company_id": person["company_id"]}, {"_id": 0}) or {}
-    match = find_match(profile, req.person_id) or {"shared": {}}
-
+    match = next((m for m in rank_cached(user["id"]) if m["person_id"] == req.person_id), None) or {"shared": {}}
     email, source = generate(build_facts(profile, match, person, company))
     t = now()
     db.outreach.update_one(

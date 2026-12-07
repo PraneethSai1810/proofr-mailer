@@ -1,15 +1,17 @@
 import os
+import threading
 
 from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from .auth import current_user, router as auth_router
 from .db import db
-from .match import router as match_router
+from .match import load_rows, router as match_router
 from .outreach import router as outreach_router
 from .profile import router as profile_router
 
 app = FastAPI(title="Proofr Mailer")
+threading.Thread(target=load_rows, daemon=True).start()
 
 app.add_middleware(
     CORSMiddleware,

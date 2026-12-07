@@ -261,6 +261,23 @@ def rank(p: Profile) -> list[dict]:
 def find_match(p: Profile, person_id: str) -> dict | None:
     return next((m for m in rank(p) if m["person_id"] == person_id), None)
 
+_rank_cache: dict[str, tuple[str, list[dict]]] = {}
+
+
+def rank_cached(user_id: str) -> list[dict]:
+    doc = db.profiles.find_one({"user_id": user_id})
+    if not doc:
+        raise HTTPException(400, "Add your profile first (upload a CV or fill the form)")
+    stamp = str(doc.get("updated_at"))
+    hit = _rank_cache.get(user_id)
+    if hit and hit[0] == stamp:
+        return hit[1]
+    results = rank(Profile.model_validate(doc["profile"]))
+    if len(_rank_cache) > 200:
+        _rank_cache.clear()
+    _rank_cache[user_id] = (stamp, results)
+    return results
+
 
 # ---------- endpoints ----------
 @router.get("/matches")
@@ -270,7 +287,7 @@ def matches(
     user: dict = Depends(current_user),
 ):
     out, counts = [], {}
-    for m in rank(get_profile(user["id"])):
+    for m in rank_cached(user["id"]):
         if counts.get(m["company_id"], 0) >= per_company:
             continue
         counts[m["company_id"]] = counts.get(m["company_id"], 0) + 1
@@ -291,9 +308,8 @@ def person_detail(person_id: str, user: dict = Depends(current_user)):
         {"_id": 0, "person_id": 1, "founder_name": 1, "role": 1},
     ))
     match = None
-    doc = db.profiles.find_one({"user_id": user["id"]})
-    if doc:
-        match = find_match(Profile.model_validate(doc["profile"]), person_id)
+    if db.profiles.find_one({"user_id": user["id"]}, {"_id": 1}):
+        match = next((m for m in rank_cached(user["id"]) if m["person_id"] == person_id), None)
     return {
         "person": {**person, "previous_companies": split_list(person.get("previous_companies"))},
         "company": company,
